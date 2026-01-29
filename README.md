@@ -22,7 +22,7 @@ The model learns a mapping from an input image to a corresponding output image b
 ### 🚀 How to Run the Project
 
 1. Open **Google Colab**
-2. Upload `prodigyTask3.ipynb`  
+2. Upload `prodigyTask4.ipynb`  
    **OR** open it directly using the GitHub notebook URL
 3. Run all cells sequentially
 4. The model performs image-to-image translation
